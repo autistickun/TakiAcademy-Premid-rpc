@@ -1,0 +1,34 @@
+{
+  "$schema": "https://schemas.premid.app/metadata/1.17",
+  "apiVersion": 1,
+  "author": {
+    "name": "autistickun",
+    "id": "1581753690295902290"
+  },
+  "service": "TakiAcademy",
+  "description": {
+    "en": "TakiAcademy is Tunisia's leading online educational platform, offering video lessons, exercises, and live sessions for students from primary school to Baccalaureate.",
+    "fr": "TakiAcademy est la première plateforme éducative en ligne en Tunisie, proposant des cours vidéo, des exercices et des séances en direct du primaire au Baccalauréat.",
+    "ar": "تقي أكاديمي هي المنصة التعليمية الأولى عبر الإنترنت في تونس، وتقدّم دروسًا وفيديوهات وتمارين وحصصًا مباشرة للتلاميذ من الابتدائي إلى البكالوريا."
+  },
+  "url": [
+    "www.takiacademy.com",
+    "app.takiacademy.com"
+  ],
+  "regExp": "^https?[:][/][/]([a-z0-9-]+[.])*takiacademy[.]com[/]",
+  "version": "1.0.0",
+  "logo": "https://dl.xwx.tn/raw/gallery/hosted%20assets/takiacademy.png",
+  "thumbnail": "https://strapi.takiacademy.com/uploads/Frame_1618869000_0a640d6129.webp",
+  "color": "#00A8E8",
+  "category": "other",
+  "iframe": true,
+  "iFrameRegExp": ".*",
+  "tags": [
+    "education",
+    "learning",
+    "tunisia",
+    "study",
+    "courses",
+    "bac"
+  ]
+}
